@@ -13,6 +13,19 @@
       "certificateSha256": "3043ab51c5795feccc6c2b1b304b9d0edd0fdddcc59261b28b274f9e0bed59e3",
       "firmwareVersion": "2.13.12",
       "notes": "## Для тестировщиков\n\nПервая публичная бета с обновлением через GitHub. Для следующих бета-версий в каждой редакции выберите Настройки > Обновление приложения > Публичная бета.\n\n- Исправлены ошибки повторного подключения по Wi-Fi, настройки через Bluetooth и сохранения параметров устройства.\n- Исправлена остановка аудиоуправления. Добавлена проверка модели платы перед обновлением прошивки.\n- В комплекте прошивка 2.13.12 для ESP32-C3, S3 N16R8 и S3 N8R2. Резервная версия 2.13.9. Установка APK не прошивает плату. Испытания на оборудовании ещё впереди.\n\nРядом со старыми тестовыми приложениями .next появятся отдельные приложения. Их настройки автоматически не переносятся.\n\n## For testers\n\nFirst public beta with GitHub updates. For future betas, select Settings > App updates > Public beta in each edition.\n\n- Fixed Wi-Fi reconnection, Bluetooth setup and saving device settings.\n- Fixed audio control shutdown and added board checks before firmware updates.\n- Includes firmware 2.13.12 for ESP32-C3, S3 N16R8 and S3 N8R2 with 2.13.9 as a fallback. Installing the APK does not flash your board. Hardware testing is pending.\n\nOlder .next test apps remain installed alongside these editions. Settings do not transfer automatically."
+    },
+    {
+      "applicationId": "com.plasmatube.modulator.simple",
+      "channel": "beta",
+      "versionCode": 198,
+      "versionName": "1.2.198",
+      "tag": "com.plasmatube.modulator.simple-beta-b198",
+      "asset": "Plasmatube_v1.2.198_b198_Simple_release_21.12.26.apk",
+      "size": 6840834,
+      "sha256": "464ae5a97aa23a923a3aaa5b846cb05e8810155966c1a1012515afc827fcf740",
+      "certificateSha256": "3043ab51c5795feccc6c2b1b304b9d0edd0fdddcc59261b28b274f9e0bed59e3",
+      "firmwareVersion": "2.13.12",
+      "notes": "## Для тестировщиков\n\nПервая публичная бета с обновлением через GitHub. Для следующих бета-версий в каждой редакции выберите Настройки > Обновление приложения > Публичная бета.\n\n- Исправлены ошибки повторного подключения по Wi-Fi, настройки через Bluetooth и сохранения параметров устройства.\n- Исправлена остановка аудиоуправления. Добавлена проверка модели платы перед обновлением прошивки.\n- В комплекте прошивка 2.13.12 для ESP32-C3, S3 N16R8 и S3 N8R2. Резервная версия 2.13.9. Установка APK не прошивает плату. Испытания на оборудовании ещё впереди.\n\nРядом со старыми тестовыми приложениями .next появятся отдельные приложения. Их настройки автоматически не переносятся.\n\n## For testers\n\nFirst public beta with GitHub updates. For future betas, select Settings > App updates > Public beta in each edition.\n\n- Fixed Wi-Fi reconnection, Bluetooth setup and saving device settings.\n- Fixed audio control shutdown and added board checks before firmware updates.\n- Includes firmware 2.13.12 for ESP32-C3, S3 N16R8 and S3 N8R2 with 2.13.9 as a fallback. Installing the APK does not flash your board. Hardware testing is pending.\n\nOlder .next test apps remain installed alongside these editions. Settings do not transfer automatically."
     }
   ]
 }
