@@ -4,15 +4,15 @@
     {
       "applicationId": "com.plasmatube.modulator",
       "channel": "beta",
-      "versionCode": 199,
-      "versionName": "1.2.199",
-      "tag": "com.plasmatube.modulator-beta-b199",
-      "asset": "Plasmatube_v1.2.199_b199_Full_release_21.12.26.apk",
+      "versionCode": 200,
+      "versionName": "1.2.200",
+      "tag": "com.plasmatube.modulator-beta-b200",
+      "asset": "Plasmatube_v1.2.200_b200_Full_release_21.12.26.apk",
       "size": 7103774,
-      "sha256": "b502ab95355b5add5bba096267670d8cb6f96b42dd8be9bf7cebea97acef0237",
+      "sha256": "e3c6f2f76e82f0807cf249fd37a454c1d88e261d13c13e715896a610348d97a4",
       "certificateSha256": "3043ab51c5795feccc6c2b1b304b9d0edd0fdddcc59261b28b274f9e0bed59e3",
       "firmwareVersion": "2.13.13",
-      "notes": "## Исправления в Full и Simple\n\n- Кириллица в названиях устройств снова читается при поиске по Wi-Fi и в диагностике. Приложение восстанавливает повреждённое имя из корректного ответа устройства и сохраняет локальные названия.\n- При переименовании виден лимит 32 байта UTF-8. Прошивка 2.13.13 принимает полные имена, включая названия из 16 русских букв. На старых прошивках имена длиннее 16 байт остаются в приложении. После обновления платы их можно записать повторно.\n- Исправлены язык уведомлений и сохранение выбранного устройства при пересоздании экрана подключения Simple.\n\nВ APK входят образы 2.13.13 для ESP32-C3, S3 N16R8 и S3 N8R2. Резервная версия 2.13.9. Прошивка устанавливается отдельно. Испытания новой прошивки на физических платах ещё не завершены.\n\nОбновление поверх 1.2.198 сохраняет настройки. Старые тестовые пакеты .next остаются отдельными приложениями, их данные сами не переносятся.\n\n## Full and Simple fixes\n\n- Wi-Fi discovery and diagnostics display UTF-8 device names. Valid device replies repair corrupted names while preserving local aliases.\n- The rename field shows a 32-byte UTF-8 limit. Firmware 2.13.13 accepts extended names. With older firmware, names longer than 16 bytes are saved locally. Save the name again after updating the board to write it to the device.\n- Fixed notification language and kept the selected device when Android recreates the Simple setup screen.\n\nIncludes firmware 2.13.13 for ESP32-C3, S3 N16R8 and S3 N8R2 with 2.13.9 as a fallback. Board updates require a separate action. Hardware testing is pending.\n\nInstalling over 1.2.198 retains settings. Legacy .next packages are separate and do not transfer their data automatically."
+      "notes": "## Full и Simple\n\n- В Full при изменении диапазона PWM ползунки и кнопка «Применить» остаются на месте. Строка состояния различает отправку, отсутствие подтверждения и ожидание подключения.\n- Запоздалый ответ устройства больше не затирает начатую правку. При переключении между приборами у каждого остаётся свой диапазон.\n- В обеих редакциях уточнено предупреждение о перезагрузке при сбросе Wi-Fi. Изменение PWM не требует перезапуска.\n\nУстанавливайте поверх 1.2.199 своей редакции. Прошивка 2.13.13 и резервная 2.13.9 без изменений. Для этого исправления обновлять плату не нужно.\n\n## Full and Simple\n\n- In Full, PWM sliders and the Apply button stay in place during updates. The status line distinguishes sending, missing acknowledgement and changes queued while offline.\n- Late replies no longer overwrite edits. Each device keeps its own calibration range when switching devices.\n- Both editions clarify that clearing Wi-Fi restarts the device. PWM changes do not require a restart.\n\nInstall over 1.2.199 of the same edition. Bundled firmware 2.13.13 and fallback 2.13.9 are unchanged. No board update is needed."
     },
     {
       "applicationId": "com.plasmatube.modulator.simple",
