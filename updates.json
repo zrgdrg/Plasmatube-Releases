@@ -4,15 +4,15 @@
     {
       "applicationId": "com.plasmatube.modulator",
       "channel": "beta",
-      "versionCode": 200,
-      "versionName": "1.2.200",
-      "tag": "com.plasmatube.modulator-beta-b200",
-      "asset": "Plasmatube_v1.2.200_b200_Full_release_21.12.26.apk",
-      "size": 7103774,
-      "sha256": "e3c6f2f76e82f0807cf249fd37a454c1d88e261d13c13e715896a610348d97a4",
+      "versionCode": 201,
+      "versionName": "1.2.201",
+      "tag": "com.plasmatube.modulator-beta-b201",
+      "asset": "Plasmatube_v1.2.201_b201_Full_release_28.12.26.apk",
+      "size": 7104446,
+      "sha256": "f647f43b0815ade270a68d43fbb38bf8022b211d3d8e5f832ad0d131e03bb320",
       "certificateSha256": "3043ab51c5795feccc6c2b1b304b9d0edd0fdddcc59261b28b274f9e0bed59e3",
-      "firmwareVersion": "2.13.13",
-      "notes": "## Full и Simple\n\n- В Full при изменении диапазона PWM ползунки и кнопка «Применить» остаются на месте. Строка состояния различает отправку, отсутствие подтверждения и ожидание подключения.\n- Запоздалый ответ устройства больше не затирает начатую правку. При переключении между приборами у каждого остаётся свой диапазон.\n- В обеих редакциях уточнено предупреждение о перезагрузке при сбросе Wi-Fi. Изменение PWM не требует перезапуска.\n\nУстанавливайте поверх 1.2.199 своей редакции. Прошивка 2.13.13 и резервная 2.13.9 без изменений. Для этого исправления обновлять плату не нужно.\n\n## Full and Simple\n\n- In Full, PWM sliders and the Apply button stay in place during updates. The status line distinguishes sending, missing acknowledgement and changes queued while offline.\n- Late replies no longer overwrite edits. Each device keeps its own calibration range when switching devices.\n- Both editions clarify that clearing Wi-Fi restarts the device. PWM changes do not require a restart.\n\nInstall over 1.2.199 of the same edition. Bundled firmware 2.13.13 and fallback 2.13.9 are unchanged. No board update is needed."
+      "firmwareVersion": "2.13.14",
+      "notes": "## Full и Simple\n\n- Труба, выключенная кнопкой питания в приложении, больше не включается сама, если телефон потерял связь (VPN, выключенный Wi-Fi, закрытое приложение). Она остаётся выключенной, пока вы не включите её в приложении или не отключите питание контроллера.\n- То же действует для отдельной трубы, погашенной в списке внизу вкладок Full.\n- Выключение переживает сбой и программный перезапуск контроллера.\n- Сохранённый в трубе вид больше не может быть случайно перезаписан, пока труба погашена или обновляется.\n\n**Нужно обновить и приложение, и прошивку трубы до 2.13.14.** Прошивка входит в приложение: откройте карточку трубы и нажмите \"Обновить\". Со старой прошивкой труба по-прежнему вернётся к сохранённому виду через несколько секунд после потери связи.\n\nПогашенная труба остаётся под напряжением. Для аварийной остановки используйте автомат.\n\nУстанавливайте поверх 1.2.200 своей редакции. Резервная прошивка 2.13.9 без изменений.\n\n## Full and Simple\n\n- A tube turned off with the power button in the app no longer lights up by itself when the phone loses the connection (VPN, Wi-Fi off, app closed). It stays off until you turn it on in the app or power-cycle the controller.\n- The same applies to a single tube switched off in the list at the bottom of the Full tabs.\n- The off state survives a controller crash or software restart.\n- The look saved in the tube can no longer be overwritten by accident while the tube is off or updating.\n\n**Both the app and the tube firmware (2.13.14) must be updated.** The firmware ships inside the app: open the tube card and tap Update. With older firmware the tube still returns to its saved look a few seconds after the connection is lost.\n\nA tube that is off in the app stays energized. For an emergency stop use the breaker.\n\nInstall over 1.2.200 of the same edition. Fallback firmware 2.13.9 is unchanged."
     },
     {
       "applicationId": "com.plasmatube.modulator.simple",
