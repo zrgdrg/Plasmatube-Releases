@@ -30,15 +30,15 @@
     {
       "applicationId": "com.plasmatube.modulator.simple",
       "channel": "beta",
-      "versionCode": 206,
-      "versionName": "1.2.206",
-      "tag": "com.plasmatube.modulator.simple-beta-b206",
-      "asset": "Plasmatube_v1.2.206_b206_Simple_release_28.12.26.apk",
-      "size": 6874706,
-      "sha256": "6cc5acdc8ea33c22002be69e87ae2feda9a01103e0b4432ddc3e3555d03e56d0",
+      "versionCode": 207,
+      "versionName": "1.2.207",
+      "tag": "com.plasmatube.modulator.simple-beta-b207",
+      "asset": "Plasmatube_v1.2.207_b207_Simple_release_28.12.26.apk",
+      "size": 6874742,
+      "sha256": "73a4b245c108b6dd740af9d1f67271cfcfc95631397cff806551483a9de61cb9",
       "certificateSha256": "3043ab51c5795feccc6c2b1b304b9d0edd0fdddcc59261b28b274f9e0bed59e3",
       "firmwareVersion": "2.13.15",
-      "notes": "## Full и Simple\n\n- **Два приложения PlasmaTube на одном телефоне больше не мешают друг другу.** Раньше Full и Simple, запущенные вместе, одновременно слали трубе свои сигналы. Теперь трубами управляет то приложение, которое открыто. Остальные сразу замолкают и освобождают связь.\n- Если открытое приложение свернуть или выключить экран, оно продолжает светить и играть музыку. Если его закрыть, другое не включается само: оно начнет управлять, когда вы его откроете.\n- Выключенная труба остается выключенной при переходе между приложениями.\n- На разделенном экране управляет то окно, которого вы коснулись последним.\n\n**Обновите обе редакции.** Версии 1.2.205 и старше не умеют уступать управление. Пока такая версия запущена, помехи остаются. Новое приложение предупредит о ней: обновите ее, удалите или остановите в настройках Android.\n\nПрошивка в комплекте прежняя, 2.13.15. Устанавливайте поверх предыдущей версии своей редакции.\n\n## Full and Simple\n\n- **Two PlasmaTube apps on one phone no longer interfere.** Full and Simple running together used to send their signals to the tube at the same time. Now the app that is open controls the tubes. The others fall silent at once and release the connection.\n- When the open app goes to the background or the screen turns off, it keeps driving the light and the music. When it is closed, the other one does not take over by itself: it starts controlling when you open it.\n- A tube that is switched off stays off when you move between the apps.\n- In split screen, the window you touched last is in control.\n\n**Update both editions.** Version 1.2.205 and older cannot hand over control. While such a version runs, the interference remains. The new app warns about it: update it, remove it or force stop it in Android settings.\n\nThe bundled firmware is still 2.13.15. Install over the previous version of the same edition."
+      "notes": "## Full и Simple\n\n- **Старые версии PlasmaTube нужно удалить.** Если на телефоне есть версия 1.2.205 или старше, в том числе тестовая, приложение не работает, пока вы её не удалите. Кнопка \"Удалить\" открывает системное окно, где нужно подтвердить удаление. Без подтверждения Android удалять приложения не позволяет.\n- Настройки удаляемого приложения пропадают вместе с ним. Если нужна вторая редакция, обновите её или установите заново.\n- **Два приложения PlasmaTube больше не мешают друг другу**, начиная с версии 1.2.206: трубой управляет открытое.\n\nПрошивка в комплекте прежняя, 2.13.15. Устанавливайте поверх предыдущей версии своей редакции.\n\n## Full and Simple\n\n- **Old PlasmaTube versions have to be removed.** If the phone has version 1.2.205 or older, test builds included, the app does not work until you remove it. The Remove button opens the system dialog where you confirm. Android does not let an app delete another one without that.\n- The settings of the removed app are deleted with it. If you need the other edition, update it or install it again.\n- **Two PlasmaTube apps no longer disturb each other** since version 1.2.206: the open one controls the tube.\n\nThe bundled firmware is still 2.13.15. Install over the previous version of the same edition."
     },
     {
       "applicationId": "com.plasmatube.modulator.simple",
