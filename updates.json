@@ -4,15 +4,15 @@
     {
       "applicationId": "com.plasmatube.modulator",
       "channel": "beta",
-      "versionCode": 207,
-      "versionName": "1.2.207",
-      "tag": "com.plasmatube.modulator-beta-b207",
-      "asset": "Plasmatube_v1.2.207_b207_Full_release_28.12.26.apk",
-      "size": 6973042,
-      "sha256": "3c24fe689472e2af5bb8a1c2a659e4497bd85bea9eff879e34a84336988ae4e4",
+      "versionCode": 208,
+      "versionName": "1.2.208",
+      "tag": "com.plasmatube.modulator-beta-b208",
+      "asset": "Plasmatube_v1.2.208_b208_Full_release_28.12.26.apk",
+      "size": 6989466,
+      "sha256": "50f8b9d8028649558cddf6c1b15eb4fb445aa67630952f122cf7f0cf1d63ff6f",
       "certificateSha256": "3043ab51c5795feccc6c2b1b304b9d0edd0fdddcc59261b28b274f9e0bed59e3",
       "firmwareVersion": "2.13.15",
-      "notes": "## Full и Simple\n\n- **Старые версии PlasmaTube нужно удалить.** Если на телефоне есть версия 1.2.205 или старше, в том числе тестовая, приложение не работает, пока вы её не удалите. Кнопка \"Удалить\" открывает системное окно, где нужно подтвердить удаление. Без подтверждения Android удалять приложения не позволяет.\n- Настройки удаляемого приложения пропадают вместе с ним. Если нужна вторая редакция, обновите её или установите заново.\n- **Два приложения PlasmaTube больше не мешают друг другу**, начиная с версии 1.2.206: трубой управляет открытое.\n\nПрошивка в комплекте прежняя, 2.13.15. Устанавливайте поверх предыдущей версии своей редакции.\n\n## Full and Simple\n\n- **Old PlasmaTube versions have to be removed.** If the phone has version 1.2.205 or older, test builds included, the app does not work until you remove it. The Remove button opens the system dialog where you confirm. Android does not let an app delete another one without that.\n- The settings of the removed app are deleted with it. If you need the other edition, update it or install it again.\n- **Two PlasmaTube apps no longer disturb each other** since version 1.2.206: the open one controls the tube.\n\nThe bundled firmware is still 2.13.15. Install over the previous version of the same edition."
+      "notes": "## Full и Simple\n\n- **Настройки старого приложения переносятся перед его удалением.** Если на телефоне есть PlasmaTube 1.2.205 или старше, новая версия объяснит, чем он мешает, заберёт из него сохранённые трубы, пресеты, группы, сети Wi-Fi и настройки звука, а потом предложит его удалить.\n- То, что вы уже настроили в новой версии, не меняется: списки объединяются, остальное берётся только там, где у вас ещё ничего не задано.\n- Чтобы достать данные, старое приложение сначала обновляется. Нужен интернет. Обновление и удаление вы подтверждаете в окнах Android.\n- Из тестовых сборок с другим ключом перенести настройки нельзя, приложение об этом предупредит.\n- После переноса можно оставить оба приложения: обновлённые версии не мешают друг другу.\n\nПрошивка в комплекте прежняя, 2.13.15. Устанавливайте поверх предыдущей версии своей редакции.\n\n## Full and Simple\n\n- **The settings of the old app move over before it is removed.** If the phone has PlasmaTube 1.2.205 or older, the new version explains how it interferes, takes the saved tubes, presets, groups, Wi-Fi networks and sound settings from it, and then offers to remove it.\n- Whatever you have already set in the new version stays: lists are joined, and other values are taken only where you have set nothing yet.\n- To reach the data, the old app is updated first. This needs Internet. You confirm the update and the removal in Android windows.\n- Settings of test builds signed with another key cannot be moved. The app tells you so.\n- After the transfer you may keep both apps: the updated versions do not disturb each other.\n\nThe bundled firmware is still 2.13.15. Install over the previous version of the same edition."
     },
     {
       "applicationId": "com.plasmatube.modulator",
