@@ -30,15 +30,15 @@
     {
       "applicationId": "com.plasmatube.modulator.simple",
       "channel": "beta",
-      "versionCode": 208,
-      "versionName": "1.2.208",
-      "tag": "com.plasmatube.modulator.simple-beta-b208",
-      "asset": "Plasmatube_v1.2.208_b208_Simple_release_28.12.26.apk",
-      "size": 6891174,
-      "sha256": "9de4a7a34bcb58d2c731768e7753e69a23483f6fe634c3144fd7b4a31d021043",
+      "versionCode": 209,
+      "versionName": "1.2.209",
+      "tag": "com.plasmatube.modulator.simple-beta-b209",
+      "asset": "Plasmatube_v1.2.209_b209_Simple_release_01.01.27.apk",
+      "size": 6891178,
+      "sha256": "c31940dd72e3298eda1aeeda6fb4e93680f3fd7b80caf4b081b51b8924f38433",
       "certificateSha256": "3043ab51c5795feccc6c2b1b304b9d0edd0fdddcc59261b28b274f9e0bed59e3",
       "firmwareVersion": "2.13.15",
-      "notes": "## Full и Simple\n\n- **Настройки старого приложения переносятся перед его удалением.** Если на телефоне есть PlasmaTube 1.2.205 или старше, новая версия объяснит, чем он мешает, заберёт из него сохранённые трубы, пресеты, группы, сети Wi-Fi и настройки звука, а потом предложит его удалить.\n- То, что вы уже настроили в новой версии, не меняется: списки объединяются, остальное берётся только там, где у вас ещё ничего не задано.\n- Чтобы достать данные, старое приложение сначала обновляется. Нужен интернет. Обновление и удаление вы подтверждаете в окнах Android.\n- Из тестовых сборок с другим ключом перенести настройки нельзя, приложение об этом предупредит.\n- После переноса можно оставить оба приложения: обновлённые версии не мешают друг другу.\n\nПрошивка в комплекте прежняя, 2.13.15. Устанавливайте поверх предыдущей версии своей редакции.\n\n## Full and Simple\n\n- **The settings of the old app move over before it is removed.** If the phone has PlasmaTube 1.2.205 or older, the new version explains how it interferes, takes the saved tubes, presets, groups, Wi-Fi networks and sound settings from it, and then offers to remove it.\n- Whatever you have already set in the new version stays: lists are joined, and other values are taken only where you have set nothing yet.\n- To reach the data, the old app is updated first. This needs Internet. You confirm the update and the removal in Android windows.\n- Settings of test builds signed with another key cannot be moved. The app tells you so.\n- After the transfer you may keep both apps: the updated versions do not disturb each other.\n\nThe bundled firmware is still 2.13.15. Install over the previous version of the same edition."
+      "notes": "## Full и Simple\n\n- **Каждая труба снова слушается своих настроек.** При передаче через Art-Net несколько труб могли оказаться на одном адресе. Тогда они светили одинаково, не замечали личных настроек и гасли вместе. Теперь приложение само спрашивает у труб их адреса, разводит совпавшие и проверяет результат.\n- Если роутер отдал адрес отключённой трубы другой, та больше не получает чужой сигнал.\n\n## Только Full\n\n- Труба, с которой сняли галочку, и трубы вне выбранной группы гаснут. Раньше они могли застыть на последней яркости.\n- В личной подстройке для музыки ползунки показывают то, что слышно, в том числе в режиме \"База\".\n\nЕсли труба не поднимается выше какой-то яркости, проверьте ручку на её корпусе: она ограничивает мощность сильнее любых настроек приложения.\n\nПрошивка в комплекте прежняя, 2.13.15. Устанавливайте поверх предыдущей версии своей редакции. Проверено на модели из шести труб, на живых трубах эта версия ещё не проверялась.\n\n## Full and Simple\n\n- **Every tube follows its own settings again.** Over Art-Net several tubes could end up on one address. They then shone alike, ignored their individual settings and went dark together. The app now asks the tubes for their addresses, moves the matching ones apart and checks the result.\n- When the router gives the address of an unplugged tube to another one, that tube no longer receives a foreign signal.\n\n## Full only\n\n- An unticked tube and the tubes outside the chosen group go dark. They could freeze at their last brightness before.\n- In the individual tuning for music the sliders show what you hear, in Basic as well.\n\nIf a tube never gets brighter than a certain level, check the knob on its case: it limits the power whatever the app asks for.\n\nThe bundled firmware is still 2.13.15. Install over the previous version of the same edition. Tested on a model of six tubes, not yet on live ones."
     },
     {
       "applicationId": "com.plasmatube.modulator.simple",
